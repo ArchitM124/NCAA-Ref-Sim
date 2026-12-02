@@ -120,7 +120,9 @@ Archit
 - [ ] Generate scenarios from real play-by-play data.
 
 ## Demo
-coming soon...
+## Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/vW-Ls_1Dy-0/maxresdefault.jpg)](https://www.youtube.com/watch?v=vW-Ls_1Dy-0)
 
 ## Author
 Archit Mundada, github.com/ArchitM124
